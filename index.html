@@ -3,55 +3,34 @@
     <title>Dillon Homepage</title>
     <link rel="stylesheet" type="text/css" href="common.css">
     <script src="./Math/math.js"></script>
+    <script src="./Math/trig.js"></script>
     <script>
       function loadit()
       {
         RandomInit(true,0);
-        tag = document.getElementById("FHE");
-        var numbers = [Math.floor(Random()*10000),Math.floor(Random()*10000),Math.floor(Random()*10000),Math.floor(Random()*10000),Math.floor(Random()*10000),Math.floor(Random()*10000)];
-        var family = {};
-        family[numbers[0]] = "Dad";
-        family[numbers[1]] = "Mom";
-        family[numbers[2]] = "Elena";
-        family[numbers[3]] = "Rachael";
-        family[numbers[4]] = "Ben";
-        family[numbers[5]] = "Hanna";
-
-        var keys = Object.keys(family).sort();
-        var ordered = [];
-        for(let i = 0;i<keys.length;i++)
+        var trig_obj = Trig();
+        var contents = "";
+        for(int i=0;i<7;i++)
         {
-          ordered.push(family[keys[i]]);
+          contents += trig_obj.BasicProblem(i);
         }
 
-        temp="<ul><li>Opening Prayer - "+ordered[0]+"</li>";
-        temp+="<li>Song - "+ordered[1]+"</li>";
-        temp+="<li>Lesson - "+ordered[2]+"</li>";
-        temp+="<li>Scripture - "+ordered[3]+"</li>";
-        temp+="<li>Food - "+ordered[4]+"</li>";
-        temp+="<li>Game - "+ordered[5]+"</li></ul>";
+        contents += trig_obj.EasyGraphFunction();
 
-        tag.innerHTML = temp;
+        contents += trig_obj.GraphFunction();
+
+        contents += trig_obj.CalcTrig();
+
+        document.getElementById("mathproblems").innerHTML = contents;
       }
     </script>
   </head>
   <body onload="loadit()">
     <h1>Dillon Homeschool</h1>
-    <p>Enjoy <a href="./asteroid_ai/index.html">this</a> a little, but don't waste your time. <a href="./asteroid_ai.zip" download="asteroid_ai.zip">Full source</a></p>.
-    <p>Each day will have a major class product that we are working on. You will normally produce homework on that subject which we will 
-    review each night. In addition every day you must do the following as a <em>separate</em> activity:<br></p>
-    <p><a href="practice.html">Every day</a></p>
-    <h2>Monday</h2>
-    <p>Study this week's Come Follow Me and prepare for home evening. Plan for:<br>
-    <span id="FHE"></span>
+    <h2>Hanna Daily Math</h2>
+    <p><a href="https://www.stitz-zeager.com/szct07042013.pdf">TRIG BOOK</a></p>
+    <p id="mathproblems">
+      
     </p>
-    <h2>Tuesday</h2>
-    <p>Spanish <a href="./spanish/index.html">link</a></p>
-    <h2>Wednesday</h2>
-    <p>Excel lessons <a href="excel.html">link</a></p>
-    <h2>Thursday</h2>
-    <p>Chemistry <a href="chemistry.html">link</a></p>
-    <h2>Friday</h2>
-    <p>Trig <a href="trig.html">link</a></p>
   </body>
 </html>
