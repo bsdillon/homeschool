@@ -163,7 +163,7 @@ Trig.prototype.GraphFunction = function()
   {
     tmp+="&theta;/"+omega+")";
   }
-  alert(tmp);
+  //alert(tmp);
   return "Graph one period of "+tmp+"</nobr>";
 }
 
