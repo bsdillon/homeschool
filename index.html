@@ -13,13 +13,17 @@
         for(let i=0;i<7;i++)
         {
           contents += trig_obj.BasicProblem(i);
+          contents += "<br><br>";
         }
 
         contents += trig_obj.EasyGraphFunction();
+        contents += "<br><br>";
 
         contents += trig_obj.GraphFunction();
+        contents += "<br><br>";
 
         contents += trig_obj.CalcTrig();
+        contents += "<br><br>";
 
         document.getElementById("mathproblems").innerHTML = contents;
       }
