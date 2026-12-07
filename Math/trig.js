@@ -56,9 +56,9 @@ Trig.prototype.TriangleProblem = function()
   }  
 }
 
-Trig.prototype.BasicProblem = function()
-{
-  var r = Math.floor(Random()*7);
+Trig.prototype.BasicProblem = function(problemIndex)
+{  
+  const r = problemIndex ?? Math.floor(Random()*7);
   switch(r)
   {
     case 0:
