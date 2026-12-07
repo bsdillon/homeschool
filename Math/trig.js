@@ -37,11 +37,11 @@ Trig.prototype.RandomTrigFunction = function()
   }
 }
 
-Trig.prototype.TriangleProblem = function()
+Trig.prototype.TriangleProblem = function(problemIndex)
 {
   var t = new Triangle();
   
-  var r = Math.floor(Random()*3);
+  const r = problemIndex ?? Math.floor(Random()*3);
   switch(r)
   {
     case 0:
