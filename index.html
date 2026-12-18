@@ -10,12 +10,18 @@
         RandomInit(true,0);
         var trig_obj = new Trig();
         var contents = "";
-        for(let i=0;i<9;i++)
+        for(let i=0;i<7;i++)
         {
           contents += "<h3>"+(i+1)+".</h3>";
           contents += trig_obj.BasicProblem(i);
           contents += "<br><br>";
         }
+
+        contents += "<h3>8</h3>";
+        contents += trig_obj.LawSines()+"<br><br>";
+
+        contents += "<h3>9</h3>";
+        contents += trig_obj.LawCosines();
 
         document.getElementById("mathproblems").innerHTML = contents;
       }
