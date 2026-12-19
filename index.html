@@ -18,10 +18,11 @@
         }
 
         var triangle = new Triangle();
-        contents += "<h3>8</h3>";
+        contents += "<h3>8</h3>Derive all parts of the triangle from these values <b>starting with</b> law of sines.";
         contents += triangle.LawSines()+"<br><br>";
 
-        contents += "<h3>9</h3>";
+        triangle = new Triangle();
+        contents += "<h3>9</h3>Derive all parts of the triangle from these values <b>starting with</b> law of cosines.";
         contents += triangle.LawCosines();
 
         document.getElementById("mathproblems").innerHTML = contents;
