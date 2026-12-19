@@ -17,11 +17,12 @@
           contents += "<br><br>";
         }
 
+        var triangle = Triangle();
         contents += "<h3>8</h3>";
-        contents += trig_obj.LawSines()+"<br><br>";
+        contents += triangle.LawSines()+"<br><br>";
 
         contents += "<h3>9</h3>";
-        contents += trig_obj.LawCosines();
+        contents += triangle.LawCosines();
 
         document.getElementById("mathproblems").innerHTML = contents;
       }
